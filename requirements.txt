@@ -1,1 +1,4 @@
 picamera
+st7789
+Pillow
+RPi.GPIO
